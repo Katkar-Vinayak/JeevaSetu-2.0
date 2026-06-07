@@ -35,5 +35,8 @@ __pycache__/
 # Logs
 *.log
 
+# SSH keys
+*.pem
+
 # OS
 Thumbs.db
